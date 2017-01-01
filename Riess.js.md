@@ -73,6 +73,7 @@ Revamp and refactor all tests:
 ## SequelizeJS
 
 * enable proper seed database support
+* seed support needs to also be able to create the schemas because default `sync` method of sequelize isnt able to create a database like mongoose does.
 * enable support to force the database seed (called sync) which drops all tables and re-creates
 * enable debugging support. currently sequelizejs spits out queries to the console (shows up on app console and when running tests)
 
