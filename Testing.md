@@ -6,6 +6,7 @@ The testing stack has seen the following changes in terms of technology tools fr
 | --- | --- |
 | Mocha Test Runner | Ava Test Runner
 | Should.js Assertion | Ava built-in Assertion
+| `Supertest` as REST client | `Request` as REST client
 
 Important enhancements 
 
